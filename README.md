@@ -42,6 +42,11 @@ This repository contains Mathematica notebooks for the analytical calculations a
 
 ## Theoretical background
 
+- M. E. Peskin and D. V. Schroeder,
+  *An Introduction to Quantum Field Theory*,
+  Addison-Wesley (1995).
+  [DOI](https://doi.org/10.1201/9780429503559)
+  
 - N. D. Birrell and P. C. W. Davies,
   *Quantum Fields in Curved Space*,
   Cambridge University Press (1982).

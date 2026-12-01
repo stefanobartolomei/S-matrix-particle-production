@@ -1,7 +1,7 @@
 # Abstract
 We study particle production induced by gravitational inhomogeneities via the S-matrix formalism of quantum field theory (QFT). Our approach combines perturbative QFT around Minkowski spacetime with linearized gravity and background field methods, treating metric perturbations as external sources.
 
-Extending previous literature (see [arXiv:2502.12249](https://arxiv.org/abs/2502.12249)), we consider massive and massless fields of various spins. We derive Bogoliubov coefficients and particle-production kernel functions using flat space QFT techniques, establishing the perturbative relation between Bogoliubov coefficients and vacuum-to-two-particle amplitudes induced by metric perturbations. Symmetry considerations yield selection rules for Bogoliubov coefficients, that substantially simplify these calculations. 
+Extending previous literature (see [arXiv:2502.12249](https://arxiv.org/abs/2502.12249), [arXiv:2606.28297](https://arxiv.org/abs/2606.28297)), we consider massive and massless fields of various spins. We derive Bogoliubov coefficients and particle-production kernel functions using flat space QFT techniques, establishing the perturbative relation between Bogoliubov coefficients and vacuum-to-two-particle amplitudes induced by metric perturbations. Symmetry considerations yield selection rules for Bogoliubov coefficients, that substantially simplify these calculations. 
 
 Within this perturbative framework, we provide a general expression for the number of produced particles. For stochastic backgrounds of scalar, vector and tensor gravitational perturbations, this expression depends on their unequal-frequency power spectrum and the corresponding production kernels.
 

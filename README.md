@@ -62,8 +62,12 @@ This repository contains Mathematica notebooks for the analytical calculations a
   Am. J. Phys. **79** (2011) 485–498.
   [arXiv:1006.1718](https://arxiv.org/abs/1006.1718)
 
-  ## Software
+## Software
 
+- Wolfram Research, Inc., *Mathematica*, Version 15.0,
+  Champaign, IL (2026).
+  [Website](https://www.wolfram.com/mathematica/).
+  
 - V. Shtabovenko, R. Mertig, and F. Orellana,
   *FeynCalc 10: Do multiloop integrals dream of computer codes?*,
   Comput. Phys. Commun. **306** (2025) 109357.

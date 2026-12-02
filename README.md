@@ -7,7 +7,7 @@ Within this perturbative framework, we provide a general expression for the numb
 
 # Repository contents
 
-This repository contains Mathematica (tested with Matheamtica 15) notebooks for the analytical calculations and consistency check described above.
+This repository contains Mathematica (tested with Mathematica 15) notebooks for the analytical calculations and consistency check described above.
 
 1. [spin-J field massless](https://github.com/stefanobartolomei/arxiv-S-matrix-particle-production/tree/c12301b25dfff4ec73973361742b949b1cfb508d/spin-J%20field%20massless) and [spin-J field massive](https://github.com/stefanobartolomei/arxiv-S-matrix-particle-production/tree/8acdf91326464d2430862e71bf16bd37e245e2bc/spin-J%20field%20massive)
    These folders contain calculations of Bogoliubov coefficients for massless and massive fields of various spins, exploiting their relation to the vacuum-to-two-particle amplitude. The notebooks also verify the selection rules and derive the production kernel functions for the gravitational sources, parametrized in Newtonian gauge.

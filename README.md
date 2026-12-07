@@ -18,7 +18,8 @@ This repository contains Mathematica (tested with Mathematica 15) notebooks for 
   This folder contains an independent derivation of the production kernels using the effective field method, providing a cross-check of the amplitude-based calculations.
 
 - [Definitions and Properties](https://github.com/stefanobartolomei/arxiv-S-matrix-particle-production/tree/6fd7b764d17b08465dd9066c2459eebdf92e46fe/Definitions%20and%20properties)
-  This folder provide the definitions and conventions for spinors, polarization vectors and polarization tensors, used throughout the discussion. It also includes consistency checks of these objects and the identities used in the derivations.
+  
+  This folder provides the definitions and conventions for spinors, polarization vectors and polarization tensors, used throughout the discussion. It also includes consistency checks of these objects and the identities used in the derivations.
 
 ## References
 

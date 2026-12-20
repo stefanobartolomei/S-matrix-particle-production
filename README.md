@@ -79,3 +79,25 @@ This repository contains Mathematica (tested with Mathematica 15) notebooks for 
   *FeynCalc 10: Do multiloop integrals dream of computer codes?*,
   Comput. Phys. Commun. **306** (2025) 109357.
   [arXiv:2312.14089](https://arxiv.org/abs/2312.14089)
+
+
+## Citation
+
+If you use the code, notebooks, or results provided in this repository
+in your research, please cite this work as follows:
+
+> S. Bartolomei, *Particle Production from Gravitational Inhomogeneities via the S-Matrix Formalism*,
+> GitHub repository (2026).
+> https://github.com/stefanobartolomei/S-matrix-particle-production
+
+### BibTeX
+
+```bibtex
+@misc{Bartolomei2026Smatrix,
+  author       = {Bartolomei, Stefano},
+  title        = {Particle Production from Gravitational Inhomogeneities via the S-Matrix Formalism},
+  year         = {2026},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/stefanobartolomei/S-matrix-particle-production}
+}
+```
